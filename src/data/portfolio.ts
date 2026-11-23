@@ -19,6 +19,20 @@ export const profile = {
 export const featuredProjects = [
   {
     number: '01',
+    name: 'AstroVitals PAK',
+    category: 'Health intelligence · Space systems',
+    description: 'An offline-first astronaut health-monitoring interface for NASA Space Apps Challenge 2026. The prototype organizes crew check-ins, simulated telemetry, health trends, alert workflows and educational spaceflight-health resources.',
+    contribution: 'Designed and developed the front-end prototype, including the mission overview, local check-in workflow, health analytics, communications simulator, privacy controls and interactive anatomy viewer.',
+    tags: ['React', 'Vite', 'JavaScript', 'Tailwind CSS', 'Recharts', 'Three.js', 'Local-first'],
+    links: [
+      { label: 'Live demo', href: 'https://astrovitalspak.netlify.app/' },
+      { label: 'Source code', href: 'https://github.com/Qaisar-baloch/AstroVitals-PAK', kind: 'source' },
+    ],
+    status: 'NASA Space Apps 2026',
+    theme: 'cyan',
+  },
+  {
+    number: '02',
     name: 'ShopAI',
     category: 'Agentic AI · Business automation',
     description: 'A Streamlit business assistant prototype for small shops. It interprets natural-language orders, checks inventory, calculates prices, suggests alternatives and presents sales insights.',
@@ -32,7 +46,7 @@ export const featuredProjects = [
     theme: 'violet',
   },
   {
-    number: '02',
+    number: '03',
     name: 'The Qualified Path',
     category: 'Education technology · Web platform',
     description: 'A scholarship preparation and guidance platform shaped by firsthand experience with the Stipendium Hungaricum application journey.',
@@ -46,7 +60,7 @@ export const featuredProjects = [
     theme: 'blue',
   },
   {
-    number: '03',
+    number: '04',
     name: 'Cloudly SaaS Analytics',
     category: 'Data analytics · Business intelligence',
     description: 'A four-page SaaS analytics dashboard covering executive overview, revenue, engagement and cohort retention. The underlying dataset is synthetic.',
@@ -59,7 +73,7 @@ export const featuredProjects = [
     theme: 'green',
   },
   {
-    number: '04',
+    number: '05',
     name: 'PneumoScan',
     category: 'Computer vision · Explainable AI',
     description: 'A chest X-ray classification application with image-quality checks and Grad-CAM visual explanations. It integrates an existing trained model; it is not a clinically validated diagnostic tool.',
@@ -73,7 +87,7 @@ export const featuredProjects = [
     theme: 'cyan',
   },
   {
-    number: '05',
+    number: '06',
     name: 'Remote Sensing Communication CanSat',
     category: 'Embedded systems · Aerospace engineering',
     description: 'A can-sized satellite simulation model developed for the International CanSat Competition 2024 and as the final-year project at SUPARCO Institute of Technical Training.',
@@ -155,6 +169,10 @@ export const achievements = [
 ]
 
 export const certifications = [
+  { title: 'Cloud Computing', issuer: 'DigiSkills', date: '18 Nov 2026', focus: 'Cloud computing concepts, infrastructure, services and modern deployment fundamentals' },
+  { title: 'Full Stack Development with MERN', issuer: 'DigiSkills', date: '18 Nov 2026', focus: 'MongoDB, Express.js, React and Node.js full-stack web development' },
+  { title: 'SEO (Search Engine Optimization)', issuer: 'DigiSkills', date: '18 Nov 2026', focus: 'Search engine optimization strategy, on-page and technical SEO fundamentals' },
+  { title: 'Startup Strategies and Entrepreneurship', issuer: 'DigiSkills', date: '18 Nov 2026', focus: 'Startup strategy, entrepreneurship, business planning and opportunity development' },
   { title: 'Artificial Intelligence Using Python', issuer: 'DigiSkills', date: '20 Jul 2026', focus: 'Python, machine learning, deep learning and AI application development' },
   { title: 'Data Analytics and Business Intelligence', issuer: 'DigiSkills', date: '20 Jul 2026', focus: 'Data analytics, data modelling, DAX and Power BI' },
   { title: 'Mathematical Foundations and Quantum Mechanics Essentials', issuer: 'Packt · Coursera', date: '02 Nov 2026', focus: 'Mathematical foundations and introductory quantum mechanics' },

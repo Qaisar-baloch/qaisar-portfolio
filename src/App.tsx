@@ -298,7 +298,7 @@ function App() {
         <SectionHeading
           eyebrow="03 / SELECTED WORK"
           title="Ideas, made tangible."
-          text="Selected projects across AI, education technology, analytics, computer vision and embedded engineering."
+          text="Selected projects across AI, space health technology, education technology, analytics, computer vision and embedded engineering."
         />
 
         <div className="project-grid">

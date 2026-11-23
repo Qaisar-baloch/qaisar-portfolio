@@ -124,7 +124,7 @@ This file exports the data used by the interface:
 | Export | What it controls |
 |---|---|
 | `profile` | Name, headline, location, portrait path, email and social links |
-| `featuredProjects` | Five featured project cards, descriptions, contributions, tags and links |
+| `featuredProjects` | Selected featured project cards, descriptions, contributions, tags and links |
 | `experience` | SUPARCO role, location, summary, responsibilities and tools |
 | `learningProjects` | Additional learning builds, descriptions, repositories and demos |
 | `technologySkills` | Tool tags displayed in each interactive technology panel |
