@@ -1,3 +1,4 @@
+import Catalog from './ProjectIndex'
 
 import { useState } from 'react'
 import { motion, AnimatePresence, type Variants } from 'framer-motion'
@@ -27,6 +28,7 @@ function SectionHeading({ eyebrow, title, text }: { eyebrow: string; title: stri
 }
 
 function App() {
+  const [weights,setWeights] = useState(128)
   const [menuOpen, setMenuOpen] = useState(false)
   const [activeTech, setActiveTech] = useState('AI')
   const [showAllLearning, setShowAllLearning] = useState(false)
@@ -36,7 +38,7 @@ function App() {
     ['Experience', '#experience'],
     ['Technologies', '#technologies'],
     ['Projects', '#projects'],
-    ['More builds', '#additional-projects'],
+    ['GitHub', '#additional-projects'],
     ['Credentials', '#credentials'],
     ['About', '#about'],
     ['Contact', '#contact']
@@ -118,11 +120,11 @@ function App() {
           </motion.div>
 
           <motion.h1 initial={{ opacity: 0, y: 25 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: .8 }}>
-            Engineering<br/><span className="gradient-text">intelligence.</span>
+            Qaisar<br/><span className="gradient-text">Khan.</span>
           </motion.h1>
 
           <motion.p className="hero-lede" initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ delay: .25 }}>
-            I explore the space where <b>Artificial Intelligence</b>, <b>Data</b> and <b>Electronics</b> meet, turning technical ideas into useful systems and experiences.
+            I build <b>embedded systems</b> and <b>AI applications</b>, from CanSat telemetry to computer vision. My focus is bringing machine learning onto small devices.
           </motion.p>
 
           <motion.div className="hero-actions" initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ delay: .4 }}>
@@ -132,7 +134,7 @@ function App() {
 
           <motion.div className="hero-footnote" initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ delay: .6 }}>
             <span className="mono">01 / 03</span>
-            <span>Curiosity across physical and digital worlds</span>
+            <span>Electronics · Machine learning · Edge AI</span>
           </motion.div>
         </div>
 
@@ -156,8 +158,8 @@ function App() {
               fetchPriority="high"
             />
             <div className="core-caption">
-              SYSTEM ONLINE<br />
-              <b>THINK · BUILD · EXPLORE</b>
+              EMBEDDED SYSTEMS<br />
+              <b>SENSE · PROCESS · INFER</b>
             </div>
           </div>
 
@@ -169,13 +171,13 @@ function App() {
 
           <div className="satellite-orbit satellite-data">
             <div className="float-chip chip-data">
-              <Database size={16} /> DATA
+              <Database size={16} /> EDGE AI
             </div>
           </div>
 
           <div className="satellite-orbit satellite-ai">
             <div className="float-chip chip-ai">
-              <BrainCircuit size={16} /> AI SYSTEMS
+              <BrainCircuit size={16} /> AI / ML
             </div>
           </div>
 
@@ -297,12 +299,37 @@ function App() {
       <section className="projects section-wrap section-pad" id="projects">
         <SectionHeading
           eyebrow="03 / SELECTED WORK"
-          title="Ideas, made tangible."
+          title="Selected engineering work"
           text="Selected projects across AI, space health technology, education technology, analytics, computer vision and embedded engineering."
         />
 
+        <section className="dispatch" aria-label="Interactive edge AI memory calculator">
+          <small>Edge AI / Interactive memory calculator</small>
+          <h3>Will the model fit?</h3>
+          <p>Move the slider to compare the memory needed for the same weights at two precisions.</p>
+          <label style={{display:'block',margin:'22px 0'}}>Model size · {(weights*1024).toLocaleString('en-US')} weights
+            <input style={{display:'block',width:'100%',accentColor:'#5cf4dc',marginTop:16}} type="range" min="32" max="512" step="16" value={weights} onChange={e=>setWeights(Number(e.target.value))}/>
+          </label>
+          {['FP32','INT8'].map((type,i)=><div key={type} style={{marginBottom:20}}>
+            <small>{type} · {weights*(i?1:4)} KiB</small>
+            <div style={{marginTop:8,background:'#25354d',borderRadius:8}}>
+              <div style={{height:10,borderRadius:8,background:i?'#5cf4dc':'#a7afff',width:weights*(i?1:4)/2048*100+'%'}}/>
+            </div>
+          </div>)}
+          <p>INT8 saves {weights*3} KiB in weight storage. A device also needs space for activations, quantization metadata and runtime code. Accuracy needs separate testing.</p>
+        </section>
+        <a className="dispatch" href="https://github.com/Qaisar-baloch/transferguard-hungary">
+          <small>WFEO Challenge 3 · Transport prototype ↗</small>
+          <h3>TransferGuard Hungary</h3>
+          <p>Should a connecting service wait for late passengers? This offline prototype helps dispatchers compare a short hold with an on-time departure using sample scenarios.</p>
+          <svg viewBox="0 0 640 64" aria-hidden="true">
+            <path d="M10 15H230L300 49H630" stroke="#52efdf" strokeWidth="4" fill="none"/>
+            <path d="M10 49H300L370 15H630" stroke="#9eacff" strokeWidth="4" fill="none"/>
+            {[10,130,300,480,630].map(x=><circle key={x} cx={x} cy={x===300?49:15} r="7" stroke="#fff" strokeWidth="3" fill="#102535"/>)}
+          </svg>
+        </a>
         <div className="project-grid">
-          {featuredProjects.map((project, i) =>
+          {[...featuredProjects.slice(-1), ...featuredProjects.slice(0,-1)].map((project, i) =>
             <motion.article
               className={`project-card ${project.theme}`}
               key={project.name}
@@ -313,7 +340,7 @@ function App() {
               transition={{ delay: i * .06 }}
             >
               <div className="project-card-top">
-                <span className="project-number">{project.number} / PROJECT</span>
+                <span className="project-number">{String(i+1).padStart(2,'0')} / PROJECT</span>
                 <span className="project-status">{project.status}</span>
               </div>
 
@@ -362,11 +389,13 @@ function App() {
 
       <section className="learning section-wrap section-pad" id="additional-projects">
         <SectionHeading
-          eyebrow="04 / EXPERIMENTS & LEARNING BUILDS"
-          title="More systems in the workshop."
-          text="A selection of training-guided and independent prototypes. These projects reflect practical exploration, not equal levels of production maturity."
+          eyebrow="04 / GITHUB"
+          title="Project index"
+          text="Newest repositories first. Search by project, technology or field."
         />
 
+        <Catalog />
+        <h3>Prototype notes and demos</h3>
         <div className="learning-list">
           {learningProjects.map((project, i) =>
             <motion.article
@@ -442,7 +471,7 @@ function App() {
           )}
         </div>
 
-        <p className="learning-note"><GraduationCap size={14}/> Only completed courses are listed here. In-progress learning can be added separately later.</p>
+        <p className="learning-note"><GraduationCap size={14}/> Selected completed courses and certifications.</p>
       </section>
 
       <section className="about section-wrap section-pad" id="about">
