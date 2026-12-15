@@ -1,4 +1,4 @@
-import Catalog from './Catalog'
+import Catalog from './ProjectIndex'
 
 import { useState } from 'react'
 import { motion, AnimatePresence, type Variants } from 'framer-motion'
