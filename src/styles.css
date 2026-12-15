@@ -1301,3 +1301,18 @@ button { font: inherit; color: inherit; }
     animation: none !important;
   }
 }
+/* Engineering archive */
+.index-panel{margin:2rem 0 4rem}
+.index-tools,.index-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,265px),1fr));gap:14px;margin:18px 0}
+.index-tools{align-items:center;color:#abc0d6;font:14px 'DM Mono',monospace}
+.index-tools input,.index-tools select,.index-grid a,.dispatch{min-width:0;background:#0b1524;color:#edfaff;border:1px solid #264056;border-radius:16px;padding:18px;font:inherit}
+.index-grid a{display:grid;align-content:start;gap:12px;padding:25px;overflow-wrap:anywhere;transition:border-color .2s}
+.index-grid a:hover,.index-grid a:focus-visible,.dispatch:hover{border-color:#5cf4dc}
+.index-grid small,.dispatch small{color:#5cf4dc;font:13px 'DM Mono',monospace;letter-spacing:1px;text-transform:uppercase}
+.index-grid span,.dispatch p{color:#b4c6dc;line-height:1.65}
+.dispatch{display:block;position:relative;overflow:hidden;padding:clamp(22px,4vw,48px);margin:26px 0;background:radial-gradient(ellipse at right bottom,#124451,transparent 65%),#0b1524}
+.dispatch h3{font-size:clamp(26px,4vw,52px);letter-spacing:-.045em;margin:16px 0}
+.dispatch p{max-width:620px}
+.dispatch svg{width:100%;height:64px;margin-top:24px}
+.hero-copy .gradient-text{background:linear-gradient(110deg,#5cf4dc,#72adff 65%,#c2aaff);background-clip:text;color:transparent}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
