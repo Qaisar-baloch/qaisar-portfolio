@@ -106,21 +106,26 @@ export const snapshot = [
   }
 ]
 
-type Repo = {name:string; description:string|null; language:string|null; fork:boolean; archived:boolean; private:boolean}
+type Repo = {topics?:string[];name:string; description:string|null; language:string|null; fork:boolean; archived:boolean; private:boolean}
 
 export async function discover(signal:AbortSignal){
   const found = new Map<string,typeof snapshot[number]>()
   for(let page=1;;page++){
-    const response=await fetch('https://api.github.com/users/Qaisar-baloch/repos?type=owner&sort=pushed&per_page=100&page='+page,{signal})
+    const response=await fetch('https://api.github.com/users/Qaisar-baloch/repos?type=owner&sort=created&direction=desc&per_page=100&page='+page,{signal})
     if(!response.ok) throw Error('GitHub unavailable')
     const batch:Repo[]=await response.json()
     for(const repo of batch){
       if(repo.private || !/^[a-zA-Z0-9._-]+$/.test(repo.name)) continue
       const known=snapshot.find(x=>x.name===repo.name)
+      const tags=[repo.name,...(repo.topics||[]),repo.description||''].join(' ')
+      const field=/tinyml|edge[-_ ]?ai|tflite|onnx/i.test(tags)?'Edge AI':
+        /esp32|stm32|arduino|firmware|embedded|microcontroller|kicad|pcb/i.test(tags)?'Embedded':
+        /\brag\b|faiss|retrieval/i.test(tags)?'Retrieval':
+        /pytorch|tensorflow|machine learning|computer vision|\bai\b/i.test(tags)?'AI / ML':null
       found.set(repo.name,{
         name:repo.name,
-        group:repo.archived?'Archived':repo.fork?'Fork':known?.group||repo.language||'Other',
-        description:known?.description||repo.description||'View source on GitHub'
+        group:repo.archived?'Archived':repo.fork?'Fork':known?.group||field||repo.language||'Other',
+        description:repo.description||known?.description||'View source on GitHub'
       })
     }
     if(batch.length<100) break
