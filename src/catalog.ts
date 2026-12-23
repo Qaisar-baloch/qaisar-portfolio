@@ -1,87 +1,22 @@
 export const snapshot = [
   {
-    "name": "The-Qualified-Path",
-    "description": "Scholarship guidance for Pakistani students",
-    "group": "Web"
-  },
-  {
-    "name": "Pneumonia-Detector",
-    "description": "Chest X-ray classification with Grad-CAM",
-    "group": "AI / ML"
-  },
-  {
-    "name": "remote-sensing-communication-cansat",
-    "description": "Sensor integration and radio telemetry",
+    "name": "CircuitSage-AI",
+    "description": "Multilingual electronics repair assistant with PCB annotation and manual retrieval",
     "group": "Embedded"
   },
   {
-    "name": "Cloudly-Saas-Analytics-Dashboard",
-    "description": "SaaS product analytics dashboard",
-    "group": "Data"
+    "name": "transferguard-hungary",
+    "description": "Offline transit transfer decisions",
+    "group": "Transport"
   },
   {
-    "name": "personal-profile-page",
-    "description": "Early HTML profile",
+    "name": "AstroVitals-PAK",
+    "description": "Simulated astronaut health telemetry",
     "group": "Web"
   },
   {
-    "name": "AI-Resume-Assistant",
-    "description": "AI-assisted CV review",
-    "group": "AI / ML"
-  },
-  {
-    "name": "AI-LEARNING-ROADMAP-GENERATOR",
-    "description": "Personalized learning paths",
-    "group": "AI / ML"
-  },
-  {
-    "name": "AI-content-Assistant",
-    "description": "Social content drafting",
-    "group": "AI / ML"
-  },
-  {
-    "name": "AI-EMAIL-GENERATOR",
-    "description": "Email drafting with tone controls",
-    "group": "AI / ML"
-  },
-  {
-    "name": "PDF-RAG-Chatbot",
-    "description": "Question answering over PDFs",
-    "group": "Retrieval"
-  },
-  {
-    "name": "AI-study-pack-generator-using-Ai-worklfow",
-    "description": "Study materials from course content",
-    "group": "AI / ML"
-  },
-  {
-    "name": "AI-HR-POLICY-ASSISTANT",
-    "description": "HR policy document retrieval",
-    "group": "Retrieval"
-  },
-  {
-    "name": "RASAI-AI",
-    "description": "Multi-domain helpdesk prototype",
-    "group": "AI / ML"
-  },
-  {
-    "name": "PAKISTAN-CYBER-LAW-RAG-APPLICATION",
-    "description": "Cyber law document search",
-    "group": "Retrieval"
-  },
-  {
-    "name": "shopAI",
-    "description": "Retail workflow assistant",
-    "group": "AI / ML"
-  },
-  {
-    "name": "ADVANCED-RAG-BASED-AI-DOCUMENT-ASSISTANT",
-    "description": "Multi-format document retrieval",
-    "group": "Retrieval"
-  },
-  {
-    "name": "Practice-HTML-page",
-    "description": "Multi-page HTML practice",
+    "name": "qaisar-portfolio",
+    "description": "React and TypeScript portfolio",
     "group": "Web"
   },
   {
@@ -90,19 +25,79 @@ export const snapshot = [
     "group": "Profile"
   },
   {
-    "name": "qaisar-portfolio",
-    "description": "React and TypeScript portfolio",
-    "group": "Web"
+    "name": "ADVANCED-RAG-BASED-AI-DOCUMENT-ASSISTANT",
+    "description": "Multi-format document retrieval",
+    "group": "Retrieval"
   },
   {
-    "name": "AstroVitals-PAK",
-    "description": "Simulated astronaut health telemetry",
-    "group": "Web"
+    "name": "shopAI",
+    "description": "Retail workflow assistant",
+    "group": "AI / ML"
   },
   {
-    "name": "transferguard-hungary",
-    "description": "Offline transit transfer decisions",
-    "group": "Transport"
+    "name": "PAKISTAN-CYBER-LAW-RAG-APPLICATION",
+    "description": "Cyber law document search",
+    "group": "Retrieval"
+  },
+  {
+    "name": "RASAI-AI",
+    "description": "Multi-domain helpdesk prototype",
+    "group": "AI / ML"
+  },
+  {
+    "name": "AI-HR-POLICY-ASSISTANT",
+    "description": "HR policy document retrieval",
+    "group": "Retrieval"
+  },
+  {
+    "name": "AI-study-pack-generator-using-Ai-worklfow",
+    "description": "Study materials from course content",
+    "group": "AI / ML"
+  },
+  {
+    "name": "PDF-RAG-Chatbot",
+    "description": "Question answering over PDFs",
+    "group": "Retrieval"
+  },
+  {
+    "name": "AI-EMAIL-GENERATOR",
+    "description": "Email drafting with tone controls",
+    "group": "AI / ML"
+  },
+  {
+    "name": "AI-content-Assistant",
+    "description": "Social content drafting",
+    "group": "AI / ML"
+  },
+  {
+    "name": "AI-LEARNING-ROADMAP-GENERATOR",
+    "description": "Personalized learning paths",
+    "group": "AI / ML"
+  },
+  {
+    "name": "AI-Resume-Assistant",
+    "description": "AI-assisted CV review",
+    "group": "AI / ML"
+  },
+  {
+    "name": "Cloudly-Saas-Analytics-Dashboard",
+    "description": "SaaS product analytics dashboard",
+    "group": "Data"
+  },
+  {
+    "name": "remote-sensing-communication-cansat",
+    "description": "Sensor integration and radio telemetry",
+    "group": "Embedded"
+  },
+  {
+    "name": "Pneumonia-Detector",
+    "description": "Chest X-ray classification with Grad-CAM",
+    "group": "AI / ML"
+  },
+  {
+    "name": "The-Qualified-Path",
+    "description": "Scholarship guidance for Pakistani students",
+    "group": "Web"
   }
 ]
 

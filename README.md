@@ -23,14 +23,16 @@ The hero section features a central portrait with independently animated Electro
 1. **Hero / introduction** — engineering identity and the AI, Data and Electronics focus.
 2. **Professional experience** — Sub Engineer experience in the Space Electronics Wing at SUPARCO, Karachi, Pakistan (March 2025–August 2026).
 3. **Technology universe** — interactive Electronics, Data and AI areas with related tools and methods.
-4. **Selected projects** — five featured projects:
+4. **Selected projects** — seven featured projects, plus a TransferGuard Hungary transit simulation spotlight:
+   - CircuitSage AI — a multilingual electronics repair assistant with guided troubleshooting, manual retrieval and PCB photo annotation.
+   - AstroVitals PAK — a NASA Space Apps prototype for simulated crew health monitoring.
    - ShopAI — an AI-assisted business assistant prototype for small shops.
    - The Qualified Path — a scholarship preparation and guidance web platform.
    - Cloudly SaaS Analytics — a Power BI analytics course project using a synthetic dataset.
    - PneumoScan — a chest X-ray application integrating an existing trained model; it is not presented as a clinically validated diagnostic tool.
    - Remote Sensing Communication CanSat — an embedded/aerospace team project in which Qaisar served as project lead and handled electronics, power-subsystem work, sensor integration and technical documentation.
 5. **More Builds** — a compact list of additional AI productivity, RAG and agentic learning projects.
-6. **Credentials** — selected competition recognition and completed certificates.
+6. **Credentials** — scholarship and competition recognition, Qiskit Fall Fest participation, hackathon leadership, and completed courses. The Arm course includes a Coursera verification link.
 7. **About and education** — academic background and portrait.
 8. **Toolkit** — grouped technical skills.
 9. **Contact** — email and social links.
