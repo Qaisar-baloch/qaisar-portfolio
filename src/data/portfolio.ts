@@ -19,6 +19,35 @@ export const profile = {
 export const featuredProjects = [
   {
     number: '01',
+    name: 'CircuitSage AI',
+    category: 'Electronics · Applied AI',
+    description: 'Device owners and technicians describe a fault in English, Urdu or Roman Urdu. The assistant asks follow-up questions, retrieves manual excerpts and creates a repair record. A separate PCB workspace lets technicians annotate photos and compare recorded measurements.',
+    contribution: 'Led a four-person team in the 48-hour PakAngels Cohort 12 hackathon and helped build the troubleshooting workflow for both consumer and professional users.',
+    tags: ['Python', 'FastAPI', 'React', 'RAG', 'PCB inspection'],
+    links: [
+      { label: 'Live demo', href: 'https://circuitsage-ai.onrender.com/' },
+      { label: 'Source code', href: 'https://github.com/Qaisar-baloch/CircuitSage-AI', kind: 'source' },
+    ],
+    status: 'PakAngels · Cohort 12',
+    theme: 'circuit',
+  },
+  {
+    number: '02',
+    name: 'Remote Sensing Communication CanSat',
+    category: 'Embedded systems · Aerospace engineering',
+    description: 'Our CanSat combined environmental sensors, GPS and LoRa telemetry for the 2024 competition. A browser viewer replays synthetic or recorded packets and highlights gaps in the sequence.',
+    contribution: 'Project lead. Led the project work and handled the electronics section, component stuffing and soldering, hardware testing, power-subsystem calculations, design and simulations, sensor-subsystem coding and interfacing, and technical documentation.',
+    tags: ['ESP32', 'Sensor interfacing & coding', 'EPS design', 'Power calculations', 'PCB stuffing & soldering', 'Hardware testing', 'LoRa'],
+    links: [
+      { label: 'Technical documentation & media', href: 'https://drive.google.com/drive/folders/1vkQAq4ylp5WScTySMpFzcRtd9SzQPtEW?usp=drive_link' },
+      { label: 'Source code', href: 'https://github.com/Qaisar-baloch/remote-sensing-communication-cansat', kind: 'source' },
+    ],
+    status: '2nd place · ICC 2024',
+    theme: 'blue',
+    award: '2nd Place · 10th International Iran CanSat Competition 2024',
+  },
+  {
+    number: '03',
     name: 'AstroVitals PAK',
     category: 'Health intelligence · Space systems',
     description: 'An offline-first astronaut health-monitoring interface for NASA Space Apps Challenge 2026. The prototype organizes crew check-ins, simulated telemetry, health trends, alert workflows and educational spaceflight-health resources.',
@@ -32,7 +61,7 @@ export const featuredProjects = [
     theme: 'cyan',
   },
   {
-    number: '02',
+    number: '04',
     name: 'ShopAI',
     category: 'Agentic AI · Business automation',
     description: 'A Streamlit business assistant prototype for small shops. It interprets natural-language orders, checks inventory, calculates prices, suggests alternatives and presents sales insights.',
@@ -46,7 +75,7 @@ export const featuredProjects = [
     theme: 'violet',
   },
   {
-    number: '03',
+    number: '05',
     name: 'The Qualified Path',
     category: 'Education technology · Web platform',
     description: 'A scholarship preparation and guidance platform shaped by firsthand experience with the Stipendium Hungaricum application journey.',
@@ -60,10 +89,10 @@ export const featuredProjects = [
     theme: 'blue',
   },
   {
-    number: '04',
+    number: '06',
     name: 'Cloudly SaaS Analytics',
     category: 'Data analytics · Business intelligence',
-    description: 'A four-page SaaS analytics dashboard covering executive overview, revenue, engagement and cohort retention. The underlying dataset is synthetic.',
+    description: 'A Power BI report on revenue, engagement and retention, paired with a browser dashboard for filtering monthly subscription metrics and exporting synthetic data.',
     contribution: 'Created the synthetic dataset, data model, DAX measures, Power BI report and business-insight interpretation as a course project.',
     tags: ['Power BI', 'DAX', 'Python', 'Star schema', 'Data modelling'],
     links: [
@@ -73,10 +102,10 @@ export const featuredProjects = [
     theme: 'green',
   },
   {
-    number: '05',
+    number: '07',
     name: 'PneumoScan',
     category: 'Computer vision · Explainable AI',
-    description: 'A chest X-ray classification application with image-quality checks and Grad-CAM visual explanations. It integrates an existing trained model; it is not a clinically validated diagnostic tool.',
+    description: 'An educational chest X-ray classifier built around an existing model. Compare Grad-CAM overlays and explore how classification thresholds affect sensitivity and specificity on labeled data. No clinical validation.',
     contribution: 'Built the application and integrated the existing model. Model training was not my contribution.',
     tags: ['Python', 'ResNet18', 'Computer vision', 'Grad-CAM', 'Flask'],
     links: [
@@ -85,21 +114,6 @@ export const featuredProjects = [
     ],
     status: 'Research / portfolio project',
     theme: 'cyan',
-  },
-  {
-    number: '06',
-    name: 'Remote Sensing Communication CanSat',
-    category: 'Embedded systems · Aerospace engineering',
-    description: 'A can-sized satellite simulation model developed for the International CanSat Competition 2024 and as the final-year project at SUPARCO Institute of Technical Training.',
-    contribution: 'Project lead. Led the project work and handled the electronics section, component stuffing and soldering, hardware testing, power-subsystem calculations, design and simulations, sensor-subsystem coding and interfacing, and technical documentation.',
-    tags: ['ESP32', 'Sensor interfacing & coding', 'EPS design', 'Power calculations', 'PCB stuffing & soldering', 'Hardware testing', 'LoRa'],
-    links: [
-      { label: 'Technical documentation & media', href: 'https://drive.google.com/drive/folders/1vkQAq4ylp5WScTySMpFzcRtd9SzQPtEW?usp=drive_link' },
-      { label: 'Source code', href: 'https://github.com/Qaisar-baloch/remote-sensing-communication-cansat', kind: 'source' },
-    ],
-    status: '2nd place · ICC 2024',
-    theme: 'blue',
-    award: '2nd Place · 10th International Iran CanSat Competition 2024',
   },
 ]
 
@@ -120,16 +134,16 @@ export const experience = {
 }
 
 export const learningProjects: { title: string; group: string; detail: string; demo?: string; repo?: string }[] = [
-  { title: 'AI Resume Assistant', group: 'AI productivity', detail: 'LLM-assisted resume review, estimated ATS-readiness feedback and improvement suggestions.' },
+  { title: 'AI Resume Assistant', group: 'AI productivity', detail: 'LLM-assisted resume review, estimated ATS-readiness feedback and improvement suggestions.', repo: 'https://github.com/Qaisar-baloch/AI-Resume-Assistant' },
   { title: 'AI Email Generator', group: 'AI productivity', detail: 'Tone- and purpose-aware email generation.', demo: 'https://ai-email-generator-5eg2njicewvgd6eganryk3.streamlit.app/', repo: 'https://github.com/Qaisar-baloch/AI-EMAIL-GENERATOR' },
   { title: 'AI Content Assistant', group: 'AI productivity', detail: 'Platform-oriented social content generation.', demo: 'https://qaisar-baloch-ai-content-assistant-app1-ycxsdn.streamlit.app/', repo: 'https://github.com/Qaisar-baloch/AI-content-Assistant' },
   { title: 'PDF RAG Chatbot', group: 'Retrieval systems', detail: 'Document question answering with embeddings and FAISS.', demo: 'https://rag-based-ai-app-hu46rmwwh8fprdkzxcncvu.streamlit.app/', repo: 'https://github.com/Qaisar-baloch/PDF-RAG-Chatbot' },
   { title: 'AI HR Policy Assistant', group: 'Retrieval systems', detail: 'A retrieval-augmented assistant for HR policy documents.', repo: 'https://github.com/Qaisar-baloch/AI-HR-POLICY-ASSISTANT' },
-  { title: 'Advanced RAG Document Assistant', group: 'Retrieval systems', detail: 'Hybrid semantic and keyword retrieval for document-grounded responses.', repo: 'https://github.com/Qaisar-baloch/ADVANCED-RAG-BASED-AI-DOCUMENT-ASSISTANT' },
+  { title: 'Advanced RAG Document Assistant', group: 'Retrieval systems', detail: 'Search documents by keyword or semantic similarity, inspect numbered excerpts and revisit recent queries.', repo: 'https://github.com/Qaisar-baloch/ADVANCED-RAG-BASED-AI-DOCUMENT-ASSISTANT' },
   { title: 'Pakistan Cyber Law RAG', group: 'Retrieval systems', detail: 'A source-oriented legal information retrieval prototype, not legal advice.', repo: 'https://github.com/Qaisar-baloch/PAKISTAN-CYBER-LAW-RAG-APPLICATION' },
   { title: 'AI Learning Roadmap Generator', group: 'Agentic workflows', detail: 'A multi-model pipeline that generates, critiques and improves learning plans.', demo: 'https://huggingface.co/spaces/qaisar50850/AI-LEARNING-ROADMAP-GENERATOR', repo: 'https://github.com/Qaisar-baloch/AI-LEARNING-ROADMAP-GENERATOR' },
   { title: 'AI Study Pack Generator', group: 'Agentic workflows', detail: 'A multi-stage workflow for study material, quizzes and flashcards.', demo: 'https://ai-study-pack-generator-using-ai-worklfow-thb453qxysnzz547lxw2.streamlit.app/', repo: 'https://github.com/Qaisar-baloch/AI-study-pack-generator-using-Ai-worklfow' },
-  { title: 'RASAI AI', group: 'Agentic prototype', detail: 'An experimental AI assistant concept with a deployed prototype; feature scope may evolve.', demo: 'https://rasai-ai-ikwwym8y9hdyrbkbywuewk.streamlit.app/', repo: 'https://github.com/Qaisar-baloch/RASAI-AI' },
+  { title: 'RASAI AI', group: 'Agentic prototype', detail: 'A helpdesk prototype with separate university and hospital document collections, complaint tickets and a simulated appointment workflow.', demo: 'https://rasai-ai-ikwwym8y9hdyrbkbywuewk.streamlit.app/', repo: 'https://github.com/Qaisar-baloch/RASAI-AI' },
 ]
 
 export const skills = {
@@ -148,6 +162,27 @@ export const technologySkills = {
 }
 
 export const achievements = [
+  {
+    title: 'Qiskit Fall Fest 2026',
+    kind: 'PARTICIPATION',
+    issuer: 'IBM Quantum · BME',
+    detail: 'Certificate of participation in the quantum computing event hosted by Budapest University of Technology and Economics.',
+    year: '2026',
+  },
+  {
+    title: 'PakAngels Mid Hackathon',
+    kind: 'TEAM LEAD',
+    issuer: 'Generative & Agentic AI · Cohort 12',
+    detail: 'Led the CircuitSage AI team through a 48-hour build focused on multilingual electronics troubleshooting.',
+    year: '2026',
+  },
+  {
+    title: 'Stipendium Hungaricum Scholarship',
+    kind: 'SCHOLARSHIP',
+    issuer: 'Stipendium Hungaricum · Hungary',
+    detail: 'Awarded for BSc studies in Computer Science Engineering at the University of Dunaújváros.',
+    year: '2026',
+  },
   {
     title: '2nd Place · International Iran CanSat Competition 2024',
     issuer: '10th International Iran CanSat Competition',
@@ -169,6 +204,10 @@ export const achievements = [
 ]
 
 export const certifications = [
+  { title: 'Teaching AI on the Edge', issuer: 'Arm · Coursera', date: 'Dec 2026', focus: 'Teaching and applying AI on resource-constrained devices', verify: 'https://www.coursera.org/account/accomplishments/verify/XQNN0H6X7ZXU' },
+  { title: 'Introduction to On-Device AI', issuer: 'Coursera', date: 'Dec 2026', focus: 'Running AI models locally on devices' },
+  { title: 'NVIDIA: Large Language Models and Generative AI Deployment', issuer: 'Coursera', date: 'Dec 2026', focus: 'Deploying generative AI applications and large language models' },
+  { title: 'Develop Generative AI Applications: Get Started', issuer: 'IBM · Coursera', date: 'Dec 2026', focus: 'Building applications with generative AI models' },
   { title: 'Cloud Computing', issuer: 'DigiSkills', date: '18 Nov 2026', focus: 'Cloud computing concepts, infrastructure, services and modern deployment fundamentals' },
   { title: 'Full Stack Development with MERN', issuer: 'DigiSkills', date: '18 Nov 2026', focus: 'MongoDB, Express.js, React and Node.js full-stack web development' },
   { title: 'SEO (Search Engine Optimization)', issuer: 'DigiSkills', date: '18 Nov 2026', focus: 'Search engine optimization strategy, on-page and technical SEO fundamentals' },

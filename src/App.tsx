@@ -31,7 +31,6 @@ function App() {
   const [weights,setWeights] = useState(128)
   const [menuOpen, setMenuOpen] = useState(false)
   const [activeTech, setActiveTech] = useState('AI')
-  const [showAllLearning, setShowAllLearning] = useState(false)
   const [showAllCertificates, setShowAllCertificates] = useState(false)
 
   const nav = [
@@ -300,7 +299,7 @@ function App() {
         <SectionHeading
           eyebrow="03 / SELECTED WORK"
           title="Selected engineering work"
-          text="Selected projects across AI, space health technology, education technology, analytics, computer vision and embedded engineering."
+          text="From troubleshooting electronics with CircuitSage AI to capturing flight data with CanSat, these projects connect software with engineering problems."
         />
 
         <section className="dispatch" aria-label="Interactive edge AI memory calculator">
@@ -318,18 +317,8 @@ function App() {
           </div>)}
           <p>INT8 saves {weights*3} KiB in weight storage. A device also needs space for activations, quantization metadata and runtime code. Accuracy needs separate testing.</p>
         </section>
-        <a className="dispatch" href="https://github.com/Qaisar-baloch/transferguard-hungary">
-          <small>WFEO Challenge 3 · Transport prototype ↗</small>
-          <h3>TransferGuard Hungary</h3>
-          <p>Should a connecting service wait for late passengers? This offline prototype helps dispatchers compare a short hold with an on-time departure using sample scenarios.</p>
-          <svg viewBox="0 0 640 64" aria-hidden="true">
-            <path d="M10 15H230L300 49H630" stroke="#52efdf" strokeWidth="4" fill="none"/>
-            <path d="M10 49H300L370 15H630" stroke="#9eacff" strokeWidth="4" fill="none"/>
-            {[10,130,300,480,630].map(x=><circle key={x} cx={x} cy={x===300?49:15} r="7" stroke="#fff" strokeWidth="3" fill="#102535"/>)}
-          </svg>
-        </a>
         <div className="project-grid">
-          {[...featuredProjects.slice(-1), ...featuredProjects.slice(0,-1)].map((project, i) =>
+          {featuredProjects.map((project, i) =>
             <motion.article
               className={`project-card ${project.theme}`}
               key={project.name}
@@ -347,7 +336,9 @@ function App() {
               <div className="project-graphic">
                 <div className="graphic-grid"/>
                 <div className="graphic-symbol">
-                  {project.theme === 'violet'
+                  {project.theme === 'circuit'
+                    ? <Cpu/>
+                    : project.theme === 'violet'
                     ? <BrainCircuit/>
                     : project.theme === 'green'
                     ? <Database/>
@@ -385,6 +376,16 @@ function App() {
             </motion.article>
           )}
         </div>
+        <a className="dispatch" href="https://github.com/Qaisar-baloch/transferguard-hungary">
+          <small>WFEO Challenge 3 · Transport prototype ↗</small>
+          <h3>TransferGuard Hungary</h3>
+          <p>Should a connecting service wait for late passengers? This offline prototype helps dispatchers compare a short hold with an on-time departure using sample scenarios.</p>
+          <svg viewBox="0 0 640 64" aria-hidden="true">
+            <path d="M10 15H230L300 49H630" stroke="#52efdf" strokeWidth="4" fill="none"/>
+            <path d="M10 49H300L370 15H630" stroke="#9eacff" strokeWidth="4" fill="none"/>
+            {[10,130,300,480,630].map(x=><circle key={x} cx={x} cy={x===300?49:15} r="7" stroke="#fff" strokeWidth="3" fill="#102535"/>)}
+          </svg>
+        </a>
       </section>
 
       <section className="learning section-wrap section-pad" id="additional-projects">
@@ -430,7 +431,7 @@ function App() {
         <SectionHeading
           eyebrow="05 / RECOGNITION & LEARNING"
           title="Milestones and credentials."
-          text="Selected competition recognition and completed courses. Course certificates are separate from formal academic qualifications."
+          text="Scholarships, competition results, event participation and completed courses."
         />
 
         <div className="achievement-grid">
@@ -445,7 +446,7 @@ function App() {
               transition={{ delay: i * .06 }}
             >
               <div className="credential-icon"><Award size={20}/></div>
-              <span className="mono">{item.year} / RECOGNITION</span>
+              <span className="mono">{item.year} / {item.kind ?? 'RECOGNITION'}</span>
               <h3>{item.title}</h3>
               <p className="credential-issuer">{item.issuer}</p>
               <p>{item.detail}</p>
@@ -454,9 +455,9 @@ function App() {
         </div>
 
         <div className="cert-heading">
-          <div><span className="eyebrow">COMPLETED COURSES</span><h3>Selected certifications.</h3></div>
-          <button className="text-link" onClick={() => setShowAllCertificates(!showAllCertificates)}>
-            {showAllCertificates ? 'Show selected' : 'View all certificates'} <ArrowUpRight size={15}/>
+          <div><span className="eyebrow">PROFESSIONAL LEARNING</span><h3>Courses and certificates.</h3></div>
+          <button className="text-link" aria-expanded={showAllCertificates} onClick={() => setShowAllCertificates(!showAllCertificates)}>
+            {showAllCertificates ? 'Show selected' : `View all ${certifications.length} entries`} <ArrowUpRight size={15}/>
           </button>
         </div>
 
@@ -467,6 +468,7 @@ function App() {
               <h4>{cert.title}</h4>
               <p className="credential-issuer">{cert.issuer}</p>
               <p>{cert.focus}</p>
+              {cert.verify && <a className="text-link" href={cert.verify} target="_blank" rel="noreferrer">Verify credential <ExternalLink size={14}/></a>}
             </article>
           )}
         </div>
@@ -504,7 +506,7 @@ function App() {
             </div>
             <div className="edu-item">
               <span>02</span>
-              <div><h4>BS Data Science</h4><p>Virtual University of Pakistan · Online, part-time · Apr 2025 – present</p></div>
+              <div><h4>BS Data Science coursework</h4><p>Virtual University of Pakistan · Online · Two semesters completed</p></div>
             </div>
             <div className="edu-item">
               <span>03</span>
